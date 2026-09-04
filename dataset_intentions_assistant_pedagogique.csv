@@ -1,0 +1,121 @@
+question,categorie
+Comment fonctionne un capteur ultrason ?,question_cours
+Quelle est la différence entre un moteur DC et un servomoteur ?,question_cours
+Qu'est-ce que le PWM et à quoi ça sert ?,question_cours
+Pouvez-vous réexpliquer la différence entre apprentissage supervisé et non supervisé ?,question_cours
+Comment fonctionne un capteur infrarouge ?,question_cours
+Qu'est-ce qu'un GPIO sur une carte Raspberry Pi ?,question_cours
+Quelle est la différence entre Arduino et Raspberry Pi ?,question_cours
+Comment fonctionne un réseau de neurones simple ?,question_cours
+Qu'est-ce que la vision par ordinateur ?,question_cours
+Pouvez-vous expliquer ce qu'est un algorithme de classification ?,question_cours
+Comment fonctionne un bras robotique à plusieurs degrés de liberté ?,question_cours
+Qu'est-ce que ROS et à quoi ça sert ?,question_cours
+Quelle est la différence entre un capteur analogique et numérique ?,question_cours
+Comment un robot suit-il une ligne noire au sol ?,question_cours
+Qu'est-ce qu'un encodeur rotatif ?,question_cours
+Pourquoi utilise-t-on Python plutôt que C++ pour certains projets IA ?,question_cours
+Comment fonctionne un capteur de proximité capacitif ?,question_cours
+Qu'est-ce qu'une matrice de confusion ?,question_cours
+Quelle est la différence entre overfitting et underfitting ?,question_cours
+Comment fonctionne un module Bluetooth HC-05 ?,question_cours
+Qu'est-ce qu'un actuateur en robotique ?,question_cours
+Comment fonctionne l'algorithme de descente de gradient ?,question_cours
+Qu'est-ce qu'un microcontrôleur exactement ?,question_cours
+Quelle est la différence entre un capteur passif et actif ?,question_cours
+Comment fonctionne la communication I2C ?,question_cours
+Qu'est-ce qu'un réseau de neurones convolutif (CNN) ?,question_cours
+Comment fonctionne un gyroscope MPU6050 ?,question_cours
+Qu'est-ce que la cinématique inverse en robotique ?,question_cours
+Pouvez-vous réexpliquer comment fonctionne un capteur de couleur TCS230 ?,question_cours
+Qu'est-ce qu'un dataset d'entraînement ?,question_cours
+Comment fonctionne un moteur pas à pas ?,question_cours
+Qu'est-ce que le SLAM en robotique mobile ?,question_cours
+Quelle est la différence entre RAM et ROM sur une carte électronique ?,question_cours
+Comment fonctionne un capteur de température DHT11 ?,question_cours
+Qu'est-ce qu'un firmware ?,question_cours
+Pouvez-vous m'expliquer ce qu'est un bus CAN ?,question_cours
+Qu'est-ce qu'un algorithme de régression linéaire ?,question_cours
+Comment fonctionne un module GPS pour un robot mobile ?,question_cours
+Qu'est-ce que la robotique collaborative (cobots) ?,question_cours
+Comment fonctionne une batterie LiPo utilisée sur les robots ?,question_cours
+Pouvez-vous me donner un exercice sur la programmation d'un capteur ultrason ?,demande_exercice
+Auriez-vous un exercice pratique sur les servomoteurs ?,demande_exercice
+Je voudrais m'entraîner sur la classification d'images avez-vous un exercice ?,demande_exercice
+Pouvez-vous me proposer un mini-projet avec Arduino ?,demande_exercice
+J'aimerais un exercice pour pratiquer la programmation en Python sur Raspberry Pi ?,demande_exercice
+Avez-vous un exercice sur la détection d'obstacles avec un robot mobile ?,demande_exercice
+Pouvez-vous me donner un TP sur les réseaux de neurones ?,demande_exercice
+Je cherche un exercice pour m'entraîner sur la communication série Arduino ?,demande_exercice
+Auriez-vous un exercice sur le contrôle de moteurs avec PWM ?,demande_exercice
+Pouvez-vous me proposer un défi de programmation robotique pour m'entraîner ?,demande_exercice
+J'aimerais pratiquer avec un exercice sur la ligne de suivi (line follower) ?,demande_exercice
+Avez-vous un exercice sur l'utilisation de capteurs infrarouges ?,demande_exercice
+Pouvez-vous me donner un exercice sur scikit-learn pour m'entraîner ?,demande_exercice
+Je voudrais un exercice pratique sur la vision par ordinateur avec OpenCV ?,demande_exercice
+Auriez-vous un exercice pour pratiquer le montage d'un circuit avec un microcontrôleur ?,demande_exercice
+Pouvez-vous me proposer un exercice sur l'entraînement d'un modèle de classification simple ?,demande_exercice
+J'aimerais un exercice pour m'entraîner sur la cinématique d'un bras robotique ?,demande_exercice
+Avez-vous un TP sur l'utilisation d'un gyroscope ?,demande_exercice
+Pouvez-vous me donner un exercice de codage sur les boucles en Python ?,demande_exercice
+Je cherche un exercice pratique sur la programmation d'un robot suiveur de ligne ?,demande_exercice
+Auriez-vous un exercice sur le traitement d'image basique avec Python ?,demande_exercice
+Pouvez-vous me proposer un mini-défi sur l'utilisation des capteurs ultrasons pour éviter les obstacles ?,demande_exercice
+J'aimerais un exercice sur la manipulation de datasets avec pandas ?,demande_exercice
+Avez-vous un exercice pour m'entraîner sur les réseaux de neurones convolutifs ?,demande_exercice
+Pouvez-vous me donner un exercice pratique sur le contrôle d'un moteur pas à pas ?,demande_exercice
+Je voudrais un exercice de simulation robotique sur ROS ?,demande_exercice
+Auriez-vous un TP sur l'utilisation de capteurs de couleur ?,demande_exercice
+Pouvez-vous me proposer un exercice sur la régression linéaire avec un vrai dataset ?,demande_exercice
+J'aimerais un exercice pour pratiquer le calibrage d'un capteur ?,demande_exercice
+Avez-vous un exercice sur la fusion de plusieurs capteurs (sensor fusion) ?,demande_exercice
+Mon Arduino ne se connecte plus à l'ordinateur que faire ?,probleme_technique
+J'ai une erreur de compilation dans mon code Python pouvez-vous m'aider ?,probleme_technique
+Mon capteur ultrason renvoie toujours la même valeur pourquoi ?,probleme_technique
+Le servomoteur ne bouge plus depuis ce matin quel est le problème ?,probleme_technique
+J'ai un message d'erreur ModuleNotFoundError en Python comment le résoudre ?,probleme_technique
+Mon Raspberry Pi ne démarre plus que dois-je vérifier ?,probleme_technique
+Le code de mon robot suiveur de ligne plante à chaque exécution ?,probleme_technique
+J'ai une erreur de port série lorsque j'essaie de téléverser mon programme Arduino ?,probleme_technique
+Mon modèle de classification affiche toujours la même prédiction pourquoi ?,probleme_technique
+Le moteur pas à pas vibre mais ne tourne pas quel est le souci ?,probleme_technique
+J'ai une erreur IndexError dans mon script Python pouvez-vous m'aider à comprendre ?,probleme_technique
+Mon capteur infrarouge ne détecte rien que dois-je vérifier ?,probleme_technique
+Le gyroscope MPU6050 donne des valeurs incohérentes pourquoi ?,probleme_technique
+J'ai une erreur de connexion Bluetooth avec mon module HC-05 ?,probleme_technique
+Mon script d'entraînement plante avec une erreur de mémoire que faire ?,probleme_technique
+Le circuit ne s'allume plus après avoir changé la résistance quel est le problème ?,probleme_technique
+J'ai une erreur permission denied quand j'essaie d'exécuter mon script sur Raspberry Pi ?,probleme_technique
+Mon robot ne suit plus la ligne correctement depuis la mise à jour du code ?,probleme_technique
+J'ai une erreur de dimension incompatible dans mon modèle de deep learning ?,probleme_technique
+La batterie LiPo ne charge plus est-ce dangereux ?,probleme_technique
+Mon code affiche une erreur SyntaxError et je ne comprends pas où est le problème ?,probleme_technique
+Le capteur de température DHT11 renvoie des valeurs aberrantes ?,probleme_technique
+J'ai une erreur lors de l'installation de TensorFlow pouvez-vous m'aider ?,probleme_technique
+Mon bras robotique ne s'arrête pas au bon endroit malgré le code correct ?,probleme_technique
+J'ai une erreur CUDA out of memory pendant l'entraînement que faire ?,probleme_technique
+Le module GPS ne capte aucun signal quel est le problème ?,probleme_technique
+Mon algorithme de classification a une accuracy de 0 pourcent qu'est-ce qui cloche ?,probleme_technique
+J'ai une erreur de câblage mon circuit ne fonctionne plus du tout ?,probleme_technique
+Le microcontrôleur redémarre en boucle que dois-je vérifier ?,probleme_technique
+J'ai une erreur connection refused en essayant de me connecter à mon robot en Wi-Fi ?,probleme_technique
+À quelle heure commence le cours demain ?,autre
+Est-ce que les cours ont lieu pendant les vacances scolaires ?,autre
+Où puis-je récupérer mon attestation de formation ?,autre
+Quels sont les horaires d'ouverture du centre ?,autre
+Comment puis-je payer les frais de formation en plusieurs fois ?,autre
+Y a-t-il un accès Wi-Fi disponible dans les salles ?,autre
+Puis-je changer de groupe pour les séances pratiques ?,autre
+Est-ce que le centre propose un accompagnement pour trouver un stage ?,autre
+Comment contacter l'administration pour une absence justifiée ?,autre
+Le centre propose-t-il un espace pour travailler en dehors des cours ?,autre
+Quels sont les prérequis pour s'inscrire à la formation avancée ?,autre
+Est-ce que je peux emprunter du matériel robotique pour le week-end ?,autre
+Comment obtenir un duplicata de ma carte d'étudiant ?,autre
+Le centre organise-t-il des compétitions de robotique ?,autre
+Où se trouve la salle de TP niveau 2 ?,autre
+Puis-je avoir accès aux supports de cours en ligne après la formation ?,autre
+Comment signaler un problème avec mon compte sur la plateforme du centre ?,autre
+Quels sont les tarifs pour une formation complémentaire ?,autre
+Est-il possible de reporter un examen pour raison médicale ?,autre
+Le centre propose-t-il des formations le week-end ?,autre

@@ -1,0 +1,11 @@
+venv/
+env/
+__pycache__/
+*.pyc
+.env
+mlruns/
+mlflow.db
+chroma_db/
+*.sqlite3
+.vscode/
+.idea/
