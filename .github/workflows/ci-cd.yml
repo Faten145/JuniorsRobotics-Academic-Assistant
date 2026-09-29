@@ -1,0 +1,39 @@
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Vérifier que le code compile (tests basiques)
+        run: python -m py_compile api.py rag.py chunking.py embeddings.py train_classificateur.py
+
+      - name: Construire l'image Docker
+        run: docker build -t assistant-acarobotics .
+
+      - name: Se connecter au registre GitHub (GHCR)
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publier l'image (déploiement)
+        run: |
+          docker tag assistant-acarobotics ghcr.io/${{ github.repository_owner }}/assistant-acarobotics:latest
+          docker push ghcr.io/${{ github.repository_owner }}/assistant-acarobotics:latest
