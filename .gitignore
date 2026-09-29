@@ -1,11 +1,12 @@
 venv/
-env/
+.venv/
 __pycache__/
 *.pyc
 .env
-mlruns/
-mlflow.db
-chroma_db/
-*.sqlite3
-.vscode/
-.idea/
+
+# Fichiers de travail / checkpoints, pas utiles à versionner
+embeddings_checkpoint.json
+documents/
+
+# Garde chroma_db/, mlruns/ et mlflow.db : le Dockerfile en a besoin
+# pour construire l'image (COPY chroma_db, COPY mlruns, COPY mlflow.db)

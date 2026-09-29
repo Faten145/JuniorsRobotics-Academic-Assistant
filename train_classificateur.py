@@ -23,6 +23,11 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
 from sklearn.pipeline import Pipeline
 
+# Utilise une base sqlite plutôt que le dossier ./mlruns par défaut,
+# car le Model Registry MLflow nécessite un backend base de données
+# (voir https://mlflow.org/docs/latest/ml/tracking/backend-stores/)
+mlflow.set_tracking_uri("sqlite:///mlflow.db")
+
 
 # ---------------------------------------------------------------------------
 # 1. Chargement des données
@@ -80,8 +85,16 @@ with mlflow.start_run(run_name="regression_logistique"):
     mlflow.log_metric("accuracy", accuracy)
 
     # Sauvegarde du modèle entraîné (pipeline complet : TF-IDF + classifieur)
-    mlflow.sklearn.log_model(pipeline, artifact_path="model", registered_model_name="classificateur_intention_acarobotics"
-)
+    # ET enregistrement dans le Model Registry (registered_model_name)
+    # -> crée une nouvelle version à chaque exécution de ce script
+    # pip_requirements explicite évite que MLflow scanne tous les packages
+    # installés pour deviner les dépendances (étape lente et parfois bloquante)
+    mlflow.sklearn.log_model(
+        pipeline,
+        artifact_path="model",
+        registered_model_name="classificateur_intention_acarobotics",
+        pip_requirements=["scikit-learn", "pandas"],
+    )
 
 print("\nModèle entraîné et enregistré dans MLflow.")
 print("Lance 'mlflow ui' pour visualiser les détails du run.")

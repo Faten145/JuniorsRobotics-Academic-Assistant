@@ -1,0 +1,13 @@
+.venv
+__pycache__/
+*.pyc
+.git
+.gitignore
+documents/
+chunks.json
+embeddings_checkpoint.json
+dataset_intentions_assistant_pedagogique.csv
+train_classificateur.py
+chunking.py
+embeddings.py
+exemple_fastapi.py

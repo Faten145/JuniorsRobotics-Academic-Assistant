@@ -41,6 +41,10 @@ if not cle_api:
 
 client_gemini = genai.Client(api_key=cle_api)
 
+# Utilise la même base sqlite que train_classificateur.py, sinon l'API
+# ne "verrait" pas les modèles enregistrés lors de l'entraînement.
+mlflow.set_tracking_uri("sqlite:///mlflow.db")
+
 # Charge la version 1 du classificateur depuis le Model Registry MLflow.
 # Si tu as relancé train_classificateur.py plusieurs fois, adapte le
 # numéro de version (visible dans 'mlflow ui' -> onglet Models).
