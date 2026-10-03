@@ -35,7 +35,11 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Publier l'image (déploiement)
+      - name: Set lower case repository name
         run: |
-          docker tag assistant-acarobotics ghcr.io/${{ github.repository_owner }}/Satge-2:latest
-          docker push ghcr.io/${{ github.repository_owner }}/Satge-2:latest
+          echo "IMAGE_NAME=ghcr.io/$(echo '${{ github.repository }}' | tr '[:upper:]' '[:lower:]')" >> $GITHUB_ENV
+
+      - name: Tag Docker Image
+          run: |
+            docker tag assistant-acarobotics ${{ env.IMAGE_NAME }}:latest
+            docker push ${{ env.IMAGE_NAME }}:latest
