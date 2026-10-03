@@ -37,5 +37,5 @@ jobs:
 
       - name: Publier l'image (déploiement)
         run: |
-          docker tag assistant-acarobotics ghcr.io/${{ github.repository_owner }}/assistant-acarobotics:latest
-          docker push ghcr.io/${{ github.repository_owner }}/assistant-acarobotics:latest
+          docker tag assistant-acarobotics ghcr.io/${{ github.repository_owner }}/satge-2:latest
+          docker push ghcr.io/${{ github.repository_owner }}/satge-2:latest
