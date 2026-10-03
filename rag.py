@@ -16,8 +16,11 @@ Sous PowerShell, avant de lancer le script :
 
 import os
 import chromadb
+from dotenv import load_dotenv
 from google import genai
 from google.genai import types
+
+load_dotenv()
 
 
 CHROMA_DB_PATH = "chroma_db"

@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/faten/OneDrive/Desktop/classificateur/mlruns/1/models/m-e57f214e98f74865a540ce084eeee90e/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.11.0
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.15.1
+model_id: m-e57f214e98f74865a540ce084eeee90e
+model_size_bytes: 244814
+model_uuid: m-e57f214e98f74865a540ce084eeee90e
+prompts: null
+run_id: 8d6e8fa836df4481b089f3df8e3a859b
+utc_time_created: '2026-10-03 20:02:23.278687'

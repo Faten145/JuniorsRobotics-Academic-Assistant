@@ -14,6 +14,8 @@ Pour voir les résultats dans l'interface MLflow après l'exécution :
     puis ouvrir http://localhost:5000 dans le navigateur
 """
 
+import os
+import shutil
 import pandas as pd
 import mlflow
 import mlflow.sklearn
@@ -98,6 +100,16 @@ with mlflow.start_run(run_name="regression_logistique"):
 
 print("\nModèle entraîné et enregistré dans MLflow.")
 print("Lance 'mlflow ui' pour visualiser les détails du run.")
+
+# Export supplémentaire dans un dossier autonome, SANS dépendance à
+# mlruns/mlflow.db : évite le problème des chemins absolus Windows
+# enregistrés par MLflow, qui ne fonctionnent plus une fois copiés
+# dans un conteneur Linux. C'est ce dossier que l'API chargera.
+DOSSIER_EXPORT = "model_export"
+if os.path.exists(DOSSIER_EXPORT):
+    shutil.rmtree(DOSSIER_EXPORT)
+mlflow.sklearn.save_model(pipeline, path=DOSSIER_EXPORT, pip_requirements=["scikit-learn", "pandas"])
+print(f"Modèle aussi exporté dans '{DOSSIER_EXPORT}/' (portable, utilisé par l'API).")
 
 
 # ---------------------------------------------------------------------------

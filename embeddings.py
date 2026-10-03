@@ -18,8 +18,11 @@ import os
 import json
 import time
 import chromadb
+from dotenv import load_dotenv
 from google import genai
 from google.genai import types
+
+load_dotenv()
 
 
 CHUNKS_PATH = "chunks.json"
