@@ -40,6 +40,6 @@ jobs:
           echo "IMAGE_NAME=ghcr.io/$(echo '${{ github.repository }}' | tr '[:upper:]' '[:lower:]')" >> $GITHUB_ENV
 
       - name: Tag Docker Image
-          run: |
-            docker tag assistant-acarobotics ${{ env.IMAGE_NAME }}:latest
-            docker push ${{ env.IMAGE_NAME }}:latest
+        run: |
+          docker tag assistant-acarobotics ${{ env.IMAGE_NAME }}:latest
+          docker push ${{ env.IMAGE_NAME }}:latest
